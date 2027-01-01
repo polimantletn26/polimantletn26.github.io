@@ -1,0 +1,1 @@
+python manage.py import_mp_2024 "C:\Users\YOU\Downloads\MLA_MP_2026_Final.xlsx" --sheet "MP Data" --dry-run

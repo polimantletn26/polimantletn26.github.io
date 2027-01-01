@@ -1,0 +1,1 @@
+import{j as t,W as p}from"./index-BuCXvcZ9.js";function x({variant:n="primary",busy:s=!1,disabled:a=!1,icon:i,children:r,className:e="",...o}){return t.jsxs("button",{type:"button",...o,className:`btn btn-${n}${s?" is-busy":""} ${e}`.trim(),disabled:a||s,"aria-busy":s||void 0,children:[s?t.jsx(p,{size:16}):i,t.jsx("span",{children:r})]})}export{x as B};

@@ -1,0 +1,1 @@
+import{r as n}from"./index-BuCXvcZ9.js";function r(e){const[s,c]=n.useState(()=>window.matchMedia(e).matches);return n.useEffect(()=>{const t=window.matchMedia(e),a=()=>c(t.matches);return a(),t.addEventListener("change",a),()=>t.removeEventListener("change",a)},[e]),s}export{r as u};

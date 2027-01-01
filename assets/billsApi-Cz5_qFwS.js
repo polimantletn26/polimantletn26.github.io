@@ -1,0 +1,1 @@
+const c="/api/policies";async function n(t,o){const e=await fetch(t,{signal:o,headers:{Accept:"application/json"}});if(!e.ok){let s="";try{s=(await e.json()).detail||""}catch{}const a=new Error(s||`The server answered ${e.status}.`);throw a.status=e.status,a}return e.json()}const r=t=>n(`${c}/page/`,t),i=(t,o)=>n(`${c}/doc/${encodeURIComponent(t)}/`,o);export{i as a,r as f};
